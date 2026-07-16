@@ -55,4 +55,4 @@ The database contains:
 
 ## Author
 
-Abdelkader Danoune
+**Godfred APPIAH BAAH**
